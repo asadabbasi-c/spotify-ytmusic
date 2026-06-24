@@ -1,0 +1,9 @@
+.env
+oauth.json
+browser.json
+migration_progress.json
+progress_*.json
+migration.log
+.cache
+.venv/
+__pycache__/
